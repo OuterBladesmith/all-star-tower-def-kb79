@@ -1,4 +1,4 @@
-
+advanced all star tower defense Script is the best all star tower defense Script, featuring aimbot and god mode. Safe and powerful for all your needs.
 
 
 
